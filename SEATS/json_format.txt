@@ -1,0 +1,9 @@
+{
+	name: Mohammad,
+	lat: 123.4501,
+	long: 100.5643,
+	wifi rssi:{
+	AA:BB:CC:DD:EE:FF: -40,
+	11:22:EC:4B:A5:DE: -89,
+	}
+}
